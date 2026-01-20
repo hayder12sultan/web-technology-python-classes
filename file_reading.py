@@ -1,0 +1,6 @@
+read_name = open("/Users/haydra/Desktop/python/name.txt","r")
+print(read_name.readable())
+print(read_name.readlines())
+print(read_name.readline())
+print(read_name.read())
+read_name.close()
